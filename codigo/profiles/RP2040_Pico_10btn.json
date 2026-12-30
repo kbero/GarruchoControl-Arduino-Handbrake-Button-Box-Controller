@@ -1,0 +1,6 @@
+{
+  "board": "RP2040 / Pico (Serie; requiere firmware compatible)",
+  "pot_pin": "",
+  "axis_out": "SERIE",
+  "buttons": []
+}

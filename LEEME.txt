@@ -1,0 +1,84 @@
+﻿GarruchoControl
+===============
+
+Configura un freno de mano o una botonera hechos con Arduino: averigua en qué
+pin está cada botón, crea el programa de la placa y lo carga.
+
+Para usarla, abre GarruchoControl.exe. No hay que instalar nada ni tener
+internet: las herramientas de Arduino van dentro.
+
+
+CUIDADO: LO QUE BORRA LA PLACA
+------------------------------
+Los botones rojos, «Detectar botones y palanca» y «Cargar en el Arduino», borran el
+programa que tenga la placa en ese momento. La app no puede recuperarlo. Si lo
+quieres conservar, guarda antes su código (.ino).
+Mirar «En vivo» y «Botones» no cambia nada en la placa.
+
+
+PASOS
+-----
+1. Conecta el Arduino, pulsa «Detectar placa» y comprueba que el modelo es el
+   que pone en la placa. Muchas placas compatibles se identifican como otro
+   modelo: en ese caso, elígelo a mano.
+2. Pulsa «Detectar botones y palanca». Después pulsa cada botón, medio segundo
+   y de uno en uno, y mueve la palanca despacio de punta a punta. Cada botón
+   tiene que unir su pin con GND. Al acabar, «Terminar detección».
+3. Pulsa «Cargar en el Arduino». Deja la palanca suelta el primer segundo.
+4. Acciona la palanca a fondo una vez para que la placa aprenda su recorrido.
+
+SI LA PALANCA NO VA
+-------------------
+La lista de potenciómetros del paso 2 dice qué pasa en cada pin:
+- Al aire: no le llega ningún cable. Revisa la soldadura del cable central.
+- Siempre en 0: falta el cable de 5 V. Siempre al máximo: falta el de GND.
+- Da saltos: mal contacto o soldadura floja.
+- Unido a otro pin: hay un puente de estaño entre los dos.
+Si la palanca está en otro pin, la app la encuentra y usa ese.
+Después de arreglar un cable, pulsa «Volver a aprender» en «En vivo».
+
+
+La primera vez que cargas o compruebas algo tarda más, unos 30 segundos.
+
+Placas que admite: Pro Micro (5 V y 3,3 V), Micro, Leonardo, Uno, Nano y
+Mega 2560. Uno, Nano y Mega se ven en la app, pero Windows no las reconoce
+como mando. ESP32 y RP2040 no se pueden cargar desde aquí.
+
+
+QUÉ SE HA ARREGLADO RESPECTO A LA V2
+------------------------------------
+- No se podía crear el programa para Pro Micro ni Leonardo: descargaba la
+  librería «Joystick» de otro autor. Ahora lleva dentro la correcta, la de
+  Matthew Heironimus (2.1.1).
+- En Pro Micro faltaba además instalar el núcleo arduino:avr.
+- Se ha añadido el Arduino Micro.
+- Proponía el primer puerto COM aunque no fuera un Arduino. Ahora pone delante
+  las placas y avisa si eliges otro aparato, como la base de un volante.
+- Si la placa cambiaba de puerto COM tras cargarla, la app la perdía.
+- Si cargabas sin pulsar «Terminar detección», usaba los pines anteriores.
+- Todos los mandos salían con el mismo nombre.
+- Leer a la vez el mando y el puerto COM daba pulsaciones falsas.
+- En el programa de la placa, «if (Serial)» añadía 10 ms de espera en cada
+  vuelta. Ahora responde bastante más rápido.
+- Un freno sin botones ya se puede programar.
+- La detección también busca la palanca y avisa si falla algún cable.
+- El registro crecía sin límite, el CSV se rompía con las comas y no avisaba
+  si se desconectaba el cable.
+- Nuevo aspecto, nítido con la escala de Windows y para pantallas pequeñas.
+
+Se ha comprobado que el programa se genera bien para todas las placas de la
+lista. La carga y la detección de botones se han probado en una Pro Micro.
+
+
+ARCHIVOS
+--------
+GarruchoControl.exe           La aplicación.
+GarruchoControl_config.json   Tus ajustes. Aparece al usarla.
+codigo                        El código fuente.
+
+Mientras trabaja crea una carpeta temporal a su lado y la borra al cerrarse.
+Para quitarlo todo, borra esta carpeta.
+
+Para volver a crear el .exe tras cambiar el código: instala Python 3 y ejecuta
+codigo\COMPILAR_EXE.bat. Saca las herramientas de Arduino del propio .exe, así
+que no lo borres antes.

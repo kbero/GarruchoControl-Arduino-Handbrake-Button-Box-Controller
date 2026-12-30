@@ -1,0 +1,81 @@
+{
+  "board": "Solo botonera (Serie)",
+  "pot_pin": "",
+  "axis_out": "SERIE",
+  "analog_enabled": 0,
+  "buttons": [
+    {
+      "pin": 2,
+      "id": 0,
+      "label": "Botón 1 / Pin 2",
+      "active_low": true
+    },
+    {
+      "pin": 3,
+      "id": 1,
+      "label": "Botón 2 / Pin 3",
+      "active_low": true
+    },
+    {
+      "pin": 4,
+      "id": 2,
+      "label": "Botón 3 / Pin 4",
+      "active_low": true
+    },
+    {
+      "pin": 5,
+      "id": 3,
+      "label": "Botón 4 / Pin 5",
+      "active_low": true
+    },
+    {
+      "pin": 6,
+      "id": 4,
+      "label": "Botón 5 / Pin 6",
+      "active_low": true
+    },
+    {
+      "pin": 7,
+      "id": 5,
+      "label": "Botón 6 / Pin 7",
+      "active_low": true
+    },
+    {
+      "pin": 8,
+      "id": 6,
+      "label": "Botón 7 / Pin 8",
+      "active_low": true
+    },
+    {
+      "pin": 9,
+      "id": 7,
+      "label": "Botón 8 / Pin 9",
+      "active_low": true
+    },
+    {
+      "pin": 10,
+      "id": 8,
+      "label": "Botón 9 / Pin 10",
+      "active_low": true
+    },
+    {
+      "pin": 11,
+      "id": 9,
+      "label": "Botón 10 / Pin 11",
+      "active_low": true
+    },
+    {
+      "pin": 12,
+      "id": 10,
+      "label": "Botón 11 / Pin 12",
+      "active_low": true
+    },
+    {
+      "pin": 13,
+      "id": 11,
+      "label": "Botón 12 / Pin 13",
+      "active_low": true
+    }
+  ],
+  "gesture_enabled": 0
+}

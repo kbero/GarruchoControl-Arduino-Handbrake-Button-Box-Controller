@@ -1,0 +1,6 @@
+{
+  "board": "ESP32 (Serie; requiere firmware compatible)",
+  "pot_pin": "",
+  "axis_out": "SERIE",
+  "buttons": []
+}

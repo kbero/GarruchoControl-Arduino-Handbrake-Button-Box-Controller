@@ -1,0 +1,93 @@
+{
+  "board": "Arduino Pro Micro (HID)",
+  "pot_pin": "A2",
+  "axis_out": "THROTTLE",
+  "device_id": 3,
+  "analog_enabled": 1,
+  "cal_dir": 0,
+  "cal_span": 45,
+  "output_hyst": 2,
+  "gesture_enabled": 1,
+  "gesture_button_a": 0,
+  "gesture_button_b": 9,
+  "gesture_hold_ms": 1800,
+  "extra_deadzone_adc": 0,
+  "top_margin_pct": 3.0,
+  "min_span": 45,
+  "deadzone_min": 8,
+  "deadzone_max": 50,
+  "dir_extra": 20,
+  "confirm_ms": 120,
+  "save_rest_ms": 400,
+  "debounce_ms": 10,
+  "loop_ms": 4,
+  "alpha_slow": 0.08,
+  "alpha_medium": 0.25,
+  "alpha_fast": 0.65,
+  "virtual_button_id": 31,
+  "virtual_button_on": 150,
+  "virtual_button_off": 135,
+  "dtr": true,
+  "buttons": [
+    {
+      "pin": 2,
+      "id": 0,
+      "label": "Botón 1 (D2)",
+      "active_low": true
+    },
+    {
+      "pin": 3,
+      "id": 1,
+      "label": "Botón 2 (D3)",
+      "active_low": true
+    },
+    {
+      "pin": 5,
+      "id": 2,
+      "label": "Botón 3 (D5)",
+      "active_low": true
+    },
+    {
+      "pin": 6,
+      "id": 3,
+      "label": "Botón 4 (D6)",
+      "active_low": true
+    },
+    {
+      "pin": 7,
+      "id": 4,
+      "label": "Botón 5 (D7)",
+      "active_low": true
+    },
+    {
+      "pin": 9,
+      "id": 5,
+      "label": "Botón 6 (D9)",
+      "active_low": true
+    },
+    {
+      "pin": 10,
+      "id": 6,
+      "label": "Botón 7 (D10)",
+      "active_low": true
+    },
+    {
+      "pin": 14,
+      "id": 7,
+      "label": "Botón 8 (D14)",
+      "active_low": true
+    },
+    {
+      "pin": 16,
+      "id": 8,
+      "label": "Botón 9 (D16)",
+      "active_low": true
+    },
+    {
+      "pin": 8,
+      "id": 9,
+      "label": "Botón 10 (D8)",
+      "active_low": true
+    }
+  ]
+}
