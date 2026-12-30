@@ -1,2 +1,1 @@
-# GarruchoControl-Arduino-Handbrake-Button-Box-Controller
-Controlador para freno de mano (garrucho) y botonera con Arduino que genera el código necesario para que funcione al conectar la placa. Incluye app en Python, ejecutable para Windows, firmware y perfiles JSON
+GarruchoControl es un controlador para freno de mano (tipo garrucho) y botonera pensado para crear el código necesario y hacerlo funcionar en caso de conectar un Arduino. El paquete reúne la aplicación de escritorio (GarruchoControl.py y su ejecutable compilado GarruchoControl.exe), los scripts de apoyo (COMPILAR_EXE.bat y requirements.txt), ejemplos de firmware para placas y perfiles de configuración en JSON para distintos microcontroladores y esquemas de entradas
